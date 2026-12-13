@@ -12,12 +12,44 @@
 
 Minefield is Minesweeper where every board can be cleared by logic alone. Play square or hex fields, a 120-level campaign, daily and weekly boards, lessons, Endless and Time Attack, and race friends on one phone or with a board code.
 
-- A built-in solver checks every field before you play, so you never lose to a guess
-- Square and hex fields from 9 × 9 to 100 × 100, with Classic, Three Lives, No Flags, Zen, Practice, Endless and Time Attack
-- A 120-level campaign in eight chapters, daily and weekly boards, and the Logic Academy
-- Pass the phone, split-screen duel and board codes for racing on two phones
-- Eight themes, ranks, 69 achievements, stats and replays shared as video or GIF
-- No internet permission, no adverts, no tracking
+### The game
+
+- **No-guess boards:** A four-level solver checks every board before you play, from simple counts to whole-board reasoning with the mine total.
+- **Square and hex:** Classic eight-neighbour squares, or six-sided hex fields that make you think again.
+- **Every size:** Beginner, Intermediate, Expert and Extreme, or a custom field up to 100 × 100 at any density.
+- **Fast controls:** Tap to reveal, hold to flag, chord a number to clear around it, or switch tap to flag. Pinch to zoom and drag to pan big fields.
+- **Undo and lives:** Practice lets you undo and shows the odds of each square. Three Lives forgives two mistakes.
+- **Smooth to the last cell:** Ripple reveals, flag drops, a cascade on a win and a proper explosion on a loss, at a steady frame rate.
+
+### Things to play
+
+- **Campaign:** 120 fixed levels in eight chapters: First Steps, Patterns, Honeycomb, Against the Clock, No Flags, Dense Fields, Wide Open and The Gauntlet. Up to three stars each.
+- **Daily and weekly:** A new board every day and a big one every week, the same for everyone, worked out on the phone with no internet. Keep your streak going.
+- **Modes:** Classic, Three Lives, No Flags, Zen, Practice, Endless (field after field) and Time Attack (two minutes, plus 20 seconds a field).
+- **Logic Academy:** Seven short lessons from reading a number to hex boards, then endless pattern trainers for pairs, groups and mine counting.
+- **Hints you earn:** Three a day, plus more for daily wins and achievements. Each hint shows the next safe move and explains why.
+
+### Play together
+
+- **Pass the phone:** Two to four players take turns on the same field. Times are compared at the end.
+- **Split-screen duel:** Two boards on one screen, racing at the same time. Face to face turns the top board round. A mine locks you out for five seconds.
+- **Board codes:** Any board turns into a short code and a QR code. Your friend enters it and you both play exactly the same field.
+
+### Progress and replays
+
+- **Ranks and XP:** Climb from Recruit through the ranks. Levels unlock new themes and board styles.
+- **69 achievements:** For speed, skill, dedication, the campaign, daily play, modes, lessons and playing together.
+- **Stats:** Best times, win rates, 3BV per second, efficiency and your trend over time, for every mode and size.
+- **Replays:** Watch any recent game again at up to four times speed, and share it as a video or GIF.
+
+### Make it yours
+
+- **Eight themes:** Obsidian, High Contrast, Arctic, Paper, Forest, Ocean, Neon and Retro '95.
+- **Board styles:** Rounded, Sharp, Soft, Beacon and Gem.
+- **Sound:** Original sound effects for every move, with an optional soundtrack that starts switched off.
+- **Accessibility:** Colour-blind number colours, a shape for each number, larger text and full TalkBack support.
+- **Home screen widget:** Today's daily board and your streak, one tap from the home screen.
+- **Tablets and sideways:** A side-panel layout for tablets and landscape, so big fields get the whole screen.
 
 ## Download the Minefield APK
 
