@@ -1,8 +1,8 @@
-Minefield 1.0.0, the first release.
+**Minefield 1.0.1**: fixes and polish.
 
-- Minesweeper where every board can be cleared by logic alone: a built-in solver checks each field before you play.
-- Square and hex fields from 9 x 9 to 100 x 100, with Classic, Three Lives, No Flags, Zen, Practice, Endless and Time Attack.
-- A 120-level campaign in eight chapters, daily and weekly boards with streaks, and the Logic Academy.
-- Pass the phone, split-screen duel and board codes with QR codes for racing on two phones.
-- Eight themes, five board styles, ranks, 69 achievements, stats and replays shared as video or GIF.
-- No internet permission, no adverts, no tracking. Android 10 or later.
+- **Fairer dense boards**: crowded boards are now checked clue by clue so they really can be cleared by logic, and the layout you got stays the same after saving or sharing. Board codes for these new layouts need 1.0.1 to open
+- **Pass the phone and saves**: multiplayer saves keep every player, timed campaign levels and Practice Undo resume properly. Older multiplayer saves without the player list no longer show in Continue
+- **Small fixes**: the clock starts on your first flag, repeat hints aren't charged twice, practice credit can't be claimed twice, replays ignore taps, and screen reader actions are clearer
+- **Look**: better player-name contrast, standings, QR sharing, rematch buttons and short-screen layouts
+
+No internet permission, no adverts, no tracking. Android 10 or later.
