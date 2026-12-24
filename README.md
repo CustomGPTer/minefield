@@ -16,9 +16,10 @@ Minefield is Minesweeper where every board can be cleared by logic alone. Play s
 
 - **No-guess boards:** A four-level solver checks every board before you play, from simple counts to whole-board reasoning with the mine total.
 - **Square and hex:** Classic eight-neighbour squares, or six-sided hex fields that make you think again.
-- **Every size:** Beginner, Intermediate, Expert and Extreme, or a custom field up to 100 × 100 at any density.
+- **Every size:** Beginner, Intermediate, Expert and Extreme, or a custom field up to 100 × 100, with as many mines as plays well at that size.
 - **Fast controls:** Tap to reveal, hold to flag, chord a number to clear around it, or switch tap to flag. Pinch to zoom and drag to pan big fields.
 - **Undo and lives:** Practice lets you undo and shows the odds of each square. Three Lives forgives two mistakes.
+- **Pick up where you left off:** Up to eight unfinished games are kept. The daily, the weekly and campaign levels carry on from where you stopped.
 - **Smooth to the last cell:** Ripple reveals, flag drops, a cascade on a win and a proper explosion on a loss, at a steady frame rate.
 
 ### Things to play
@@ -31,7 +32,7 @@ Minefield is Minesweeper where every board can be cleared by logic alone. Play s
 
 ### Play together
 
-- **Pass the phone:** Two to four players take turns on the same field. Times are compared at the end.
+- **Pass the phone:** Two to four players take turns on the same field. Times are compared at the end, and level results are a draw.
 - **Split-screen duel:** Two boards on one screen, racing at the same time. Face to face turns the top board round. A mine locks you out for five seconds.
 - **Board codes:** Any board turns into a short code and a QR code. Your friend enters it and you both play exactly the same field.
 
