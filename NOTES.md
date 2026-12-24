@@ -1,8 +1,12 @@
-**Minefield 1.0.1**: fixes and polish.
+**Minefield 1.0.2**: keeps your unfinished games, and fairer clocks, scores and colours.
 
-- **Fairer dense boards**: crowded boards are now checked clue by clue so they really can be cleared by logic, and the layout you got stays the same after saving or sharing. Board codes for these new layouts need 1.0.1 to open
-- **Pass the phone and saves**: multiplayer saves keep every player, timed campaign levels and Practice Undo resume properly. Older multiplayer saves without the player list no longer show in Continue
-- **Small fixes**: the clock starts on your first flag, repeat hints aren't charged twice, practice credit can't be claimed twice, replays ignore taps, and screen reader actions are clearer
-- **Look**: better player-name contrast, standings, QR sharing, rematch buttons and short-screen layouts
+- **Unfinished games**: up to eight are kept, so starting something else no longer loses the one you were on. Today's daily, the weekly, a campaign level or a board code carries on where you left it, and the Daily widget no longer wipes the game you're playing
+- **Time Attack and Endless**: a pause now holds between fields, so leaving the app doesn't cost you time. Split-screen duels stop when you leave too
+- **Same board**: playing the same mines again counts as practice, so it can't set a best time or win a speed achievement
+- **Pass the phone**: level results are now a draw
+- **Pattern trainer**: the flags that come with a position are locked, so only the real move solves it
+- **Replays**: a game that ran out of time now ends by showing the mines, in shared videos and GIFs too
+- **Custom fields**: big no-guess fields no longer come out as solid blocks of mines. The most mines you can pick now depends on the size
+- **Easier to read**: darker numbers and coloured text on Arctic, Paper and Retro '95, bigger small print, and nothing cut off on narrow phones or with larger text
 
-No internet permission, no adverts, no tracking. Android 10 or later.
+Your games, scores and settings are kept when you update. No internet permission, no adverts, no tracking. Android 10 or later.
