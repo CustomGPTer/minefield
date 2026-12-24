@@ -1,9 +1,6 @@
-**Minefield 1.0.3**: easier to read on the light themes.
+**Minefield 1.0.4**: tidier achievements.
 
-- **Practice odds**: dark figures on their coloured squares on Arctic, Paper and Retro '95, in place of pale ones
-- **Grey small print**: darker on Arctic and Paper, on every screen
-- **Labels on blue**: your level, the Flag button and other labels on blue are white where the blue is dark
+- **Achievements**: "Win an Intermediate game", "Win an Expert game" and "Win an Extreme game" now read correctly
+- **Larger text**: achievement cards grow with the text, so the last line isn't clipped
 
-The dark themes look the same as before.
-
-Your games, scores and settings are kept when you update. No internet permission, no adverts, no tracking. Android 10 or later.
+Your games, scores, achievements and settings are kept when you update. No internet permission, no adverts, no tracking. Android 10 or later.
